@@ -1,0 +1,98 @@
+[
+// Zone
+  {
+      "name": "Norte"
+  },
+  // State
+  {
+      "name": "Amazonas",
+      "abbreviation": "AM"
+
+  },
+  // City
+  {
+      "name": "Parintins",
+      "state": 21
+
+  },
+  // District 101
+  {
+    "name": "Vermelho e Azul",
+    "city": 251,
+    "zone": 1
+  },
+  //Branch - 101
+  {
+      "name": "TechPIN",
+      "district": 101
+  },
+
+  //Customer - 2001
+  {
+    "district": 101,
+    "marital_status": 2,
+    "name": "Tercio Da Silva Brelaz",
+    "income": 3000,
+    "gender": "M"
+  },
+  //Departament - 26
+  {
+    "name": "DevSecOps"
+  },
+
+  //Employee 301
+  {
+    "departament": 26,
+    "name": "Ruyter Do instagram",
+    "admission_date": "2001-11-11",
+    "birth_date": "1979-07-21",
+    "salary": 9000,
+    "gender": "F",
+    "department": 26,
+    "district": 101,
+    "marital_status": 3
+  },
+   //Supplier 31
+  {
+
+    "name": "Tropa Dos Tralaleiros - AMZ",
+    "legal_document": "67.666.001/0009-31"
+  },
+  //Product Group
+  {
+    "name": "Informatica",
+    "commission_percentage": 15.09,
+    "gain_percentage": 60.0
+  },
+
+  //Product - 5001
+  {
+    "product_group": 2,
+    "supplier": 31,
+    "name": "Drone Sovietico",
+    "cost_price": 2500,
+    "sale_price": 3500,
+    "commission_max": 250
+  },
+  //Sale 10001
+  {
+
+    "customer": 2001,
+    "branch": 101,
+    "employee": 301
+
+  },
+
+  //SaleItem 500001
+  {
+    "sale": 10001,
+    "product": 5001,
+    "quantity": 1
+
+  }
+
+]
+
+
+
+

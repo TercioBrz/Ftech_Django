@@ -1,0 +1,6 @@
+.env
+requirements.txt
+.venv
+SQL
+staticfiles
+.idea

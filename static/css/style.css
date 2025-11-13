@@ -1,0 +1,95 @@
+/* Estilo geral da página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #4a76a8;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+/* Container principal */
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+}
+
+/* Formulário */
+form {
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+input[type="text"] {
+    padding: 0.5rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 100%;
+}
+
+button {
+    padding: 0.5rem;
+    background-color: #4a76a8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.5s;
+}
+
+button:hover {
+    background-color: #356090;
+}
+
+/* Área do chat */
+#chatOutput {
+    width: 100%;
+    max-width: 500px;
+    height: 400px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: white;
+    overflow-y: auto;
+    padding: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+/* Mensagens */
+.message {
+    padding: 0.5rem 0.75rem;
+    border-radius: 10px;
+    max-width: 80%;
+    word-wrap: break-word;
+}
+
+/* Mensagens do usuário (direita) */
+.message.user {
+    background-color: #d1e7dd;
+    align-self: flex-end;
+}
+
+/* Mensagens de outros (esquerda) */
+.message.other {
+    background-color: #f8d7da;
+    align-self: flex-start;
+}
+
+/* Nome em destaque */
+.message strong {
+    display: block;
+    margin-bottom: 0.2rem;
+}

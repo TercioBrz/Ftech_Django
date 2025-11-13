@@ -1,0 +1,25 @@
+
+services:
+  db:
+    build:
+      context: ./DB_postgres
+      dockerfile: Dockerfile
+    image: postgres18-dj:1.0
+    container_name: DB_postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql
+    environment:
+      POSTGRES_USER: ${DB_user}
+      POSTGRES_PASSWORD: ${DB_password}
+      POSTGRES_DB: ${DB_name}
+
+  redis:
+    image: redis
+    container_name: DB_Redis
+    ports:
+      - "6379:6379"
+
+volumes:
+  postgres_data:
