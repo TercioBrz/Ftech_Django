@@ -23,5 +23,5 @@ Get-Content -Raw "DB_postgres\SQL\sale_insert.sql" | docker exec -i DB_postgres 
 # Linux
 docker exec -i DB_postgres psql -U postgres -d Sales < DB_postgres\SQL\sale_insert.sql
 
-# daphne
+# daphne WebSocket
 daphne -b 0.0.0.0 -p 8001 "app".asgi:application
