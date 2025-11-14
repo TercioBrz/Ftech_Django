@@ -23,7 +23,5 @@ Get-Content -Raw "DB_postgres\SQL\sale_insert.sql" | docker exec -i DB_postgres 
 # Linux
 docker exec -i DB_postgres psql -U postgres -d Sales < DB_postgres\SQL\sale_insert.sql
 
-1. Criar uma query que retorne a renda mensal do cliente + 25%;
-2. O total de funcionários do sexo masculino;
-3. Funcionário que ganham entre 5.000 e 10.000;
-4. Clientes que são solteiros e ganham entre 1.200 e 2.000;
+# daphne
+daphne -b 0.0.0.0 -p 8001 "app".asgi:application

@@ -1,6 +1,4 @@
 .venv
-SQL
 staticfiles
 .idea
 .gitignore
-.env
