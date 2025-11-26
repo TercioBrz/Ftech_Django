@@ -4,7 +4,7 @@ from .filters import EmployeeFilter
 from .serializers import *
 
 class ZoneViewSet(viewsets.ModelViewSet):
-    queryset = Zone.objects.all()
+    queryset = Zone.objects.all().order_by('id')
     serializer_class = ZoneSerializer
 
 class CityViewSet(viewsets.ModelViewSet):

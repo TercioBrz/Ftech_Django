@@ -6,6 +6,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="icon" type="image/png" href="{% static 'img/chat.png' %}">
+
     <title>Chat WebSocket</title>
 </head>
 <body>
@@ -15,13 +17,10 @@
     <main>
         <form id="chatForm">
             <label for="nome">Nome:
-                <input type="text" name="nome" id="nome">
+                <input type="text" name="nome" id="nome" placeholder="Seu nome aqui">
             </label>
-
-            <br>
-
             <label for="mensagem">Mensagem:
-                <input type="text" name="mensagem" id="mensagem">
+                <input type="text" name="mensagem" id="mensagem" placeholder="Sua mensagem aqui ..">
             </label>
 
             <button type="submit">Enviar</button>
@@ -30,7 +29,8 @@
         <section id="chatOutput"></section>
 
     </main>
-    <script src="{% static 'js/chat.js' %}"></script>
+<script src="{% static 'js/chat.js' %}"></script>
 
 </body>
 </html>
+

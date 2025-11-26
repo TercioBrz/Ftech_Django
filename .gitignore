@@ -1,3 +1,4 @@
-.venv
 staticfiles
 .idea
+.idea/workspace.xml
+.venv

@@ -32,9 +32,11 @@ INSTALLED_APPS = [
     'rest_framework',
     'django_filters',
     'channels',
+    'corsheaders',
 ]
 
 MIDDLEWARE = [
+    'corsheaders.middleware.CorsMiddleware',
     'django.middleware.security.SecurityMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
     'django.middleware.common.CommonMiddleware',
@@ -42,6 +44,11 @@ MIDDLEWARE = [
     'django.contrib.auth.middleware.AuthenticationMiddleware',
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
+]
+CORS_ORIGIN_ALLOW_ALL = True
+CORS_ALLOW_ORIGINS = [
+    'http://localhost:4200',
+    'http://127.0.0.1:4200',
 ]
 
 ROOT_URLCONF = 'Loja.urls'
@@ -121,9 +128,9 @@ CHANNEL_LAYERS = {
     'default': {
         'BACKEND': 'channels_redis.core.RedisChannelLayer',
         'CONFIG': {
-            "hosts": [("127.0.0.1",6379)],
-        },
-    },
+            "hosts": [("localhost",6379)]
+        }
+    }
 }
 
 CELERY_BROKER_URL = "redis://localhost:6379/0"
@@ -152,9 +159,7 @@ USE_TZ = True
 STATIC_URL = 'static/'
 STATIC_ROOT = os.path.join(BASE_DIR,"staticfiles")
 STATICFILES_DIRS = [ #pastas adicionais para o Django procurar
-
     os.path.join(BASE_DIR,"static")
-
 ]
 
 # Default primary key field type

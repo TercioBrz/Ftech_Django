@@ -5,8 +5,21 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ab6e66a2-f333-4ad0-9c70-ad09bc701589" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/static/img/chat.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/DjangoProject.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/DjangoProject.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Loja/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/Loja/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Loja/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/Loja/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/static/css/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/static/css/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/static/images/sale.png" beforeDir="false" afterPath="$PROJECT_DIR$/static/img/sale.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/static/js/chat.js" beforeDir="false" afterPath="$PROJECT_DIR$/static/js/chat.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vendas/apps.py" beforeDir="false" afterPath="$PROJECT_DIR$/vendas/apps.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vendas/helpers.py" beforeDir="false" afterPath="$PROJECT_DIR$/vendas/helpers.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vendas/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/vendas/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vendas/viewsets.py" beforeDir="false" afterPath="$PROJECT_DIR$/vendas/viewsets.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -43,18 +56,19 @@
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/terci/OneDrive/ENGSOFT/05_periodo/DjangoProject/static/images&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/terci/OneDrive/ENGSOFT/05_periodo/DjangoProject/static/img&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.keymap&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
 }</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\terci\OneDrive\ENGSOFT\05_periodo\DjangoProject\static\img" />
       <recent name="C:\Users\terci\OneDrive\ENGSOFT\05_periodo\DjangoProject\static\images" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
@@ -147,6 +161,29 @@
       <workItem from="1763055695561" duration="11829000" />
       <workItem from="1763069347748" duration="434000" />
       <workItem from="1763070137231" duration="5574000" />
+      <workItem from="1763148872212" duration="992000" />
+      <workItem from="1763150398494" duration="376000" />
+      <workItem from="1763151548337" duration="3149000" />
+      <workItem from="1763224212458" duration="14000" />
+      <workItem from="1763340470680" duration="30000" />
+      <workItem from="1763418644291" duration="72000" />
+      <workItem from="1763491297415" duration="11000" />
+      <workItem from="1763578545029" duration="61000" />
+      <workItem from="1763760905563" duration="206000" />
+      <workItem from="1763824716061" duration="893000" />
+      <workItem from="1763827369949" duration="10000" />
+      <workItem from="1763923069499" duration="64000" />
+      <workItem from="1763931194544" duration="785000" />
+      <workItem from="1763933770553" duration="76000" />
+      <workItem from="1763934335176" duration="165000" />
+      <workItem from="1764013028339" duration="3192000" />
+      <workItem from="1764016463650" duration="265000" />
+      <workItem from="1764018352162" duration="1621000" />
+      <workItem from="1764020191940" duration="834000" />
+      <workItem from="1764024249058" duration="1316000" />
+      <workItem from="1764096063114" duration="2268000" />
+      <workItem from="1764104067913" duration="2451000" />
+      <workItem from="1764107338684" duration="8186000" />
     </task>
     <servers />
   </component>

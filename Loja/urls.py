@@ -21,7 +21,7 @@ from .core import views
 
 urlpatterns = [
 
-    path('api',include('vendas.urls')),
+    path('api/',include('vendas.urls')),
     path('admin/', admin.site.urls),
     path('api-auth/',include('rest_framework.urls')),
     path('',views.main,name='home'),

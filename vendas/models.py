@@ -99,6 +99,7 @@ class Department(BaseModel):
     class Meta:
         db_table = 'department'
         managed = True
+        ordering = ['id']
 
 class Employee(BaseModel):
 

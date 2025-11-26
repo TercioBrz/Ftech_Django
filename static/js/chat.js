@@ -2,7 +2,7 @@ const chatOutput = document.getElementById("chatOutput");
 const form = document.getElementById("chatForm");
 
 
-const ws = new WebSocket("ws://localhost:8001/ws/chat/"); // URL do seu WebSocket
+const ws = new WebSocket("ws://192.168.10.4:8001/ws/chat/"); // URL do seu WebSocket
 
 ws.onopen = () => console.log("Conectado ao WebSocket!");
 ws.onerror = (error) => console.error("Erro no WebSocket:", error);
